@@ -1,15 +1,20 @@
 Title
 2048 Game Using Python
+
 Objective
 To develop a simple Python-based 2048 game that implements tile movement, merging logic, random tile generation, score calculation, and game-over detection, while enhancing understanding of problem-solving and algorithmic programming concepts.
+
 Tech Stack
 Python 3.x : Core programming language for implementing game logic.
 Standard Python Libraries : random, sys, or any built-in modules used in the project.
 Code Editor : VS Code.
 GUI Library: Pygame.
 Git & GitHub : For version control and project hosting.
+
 Completion Instructions
+
 Game Rules
+
 The game is played on a 4×4 grid.
 Each move (Up, Down, Left, Right) slides all tiles in that direction.
 Identical tiles merge when they collide, forming a new tile of their sum (e.g., 2+2=4).
@@ -19,7 +24,9 @@ The game ends when no moves are possible (no empty spaces and no mergable tiles)
 System Workflow
 Initialize Grid
 Create a 4×4 matrix and place two random tiles (2 or 4).
+
 User Input
+
 Accept move commands: Up, Down, Left, Right.
 Process Move
 Slide tiles in the chosen direction.
